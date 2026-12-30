@@ -1,138 +1,120 @@
 # Hrithik Kumar Yadav — Personal Portfolio
 
-An immersive, interactive developer portfolio showcasing my projects, technical skills, experience, leadership activities, and development journey.
+An immersive, interactive developer portfolio showcasing my projects, technical skills, experience, and development journey.
 
-Designed with a distinctive editorial clay-inspired aesthetic, interactive scroll choreography, custom visual textures, and a bespoke 3D portrait bust.
-
-Built using HTML5, CSS3, and Vanilla JavaScript without any external build tools or frameworks.
+Built using HTML5, CSS3, and Vanilla JavaScript with a distinctive editorial clay-inspired aesthetic, interactive animations, and custom visual effects.
 
 ---
 
-## Overview
+## Live Demo
 
-This portfolio is designed to present my work and technical capabilities through an interactive visual experience rather than a conventional static portfolio layout.
+**[Visit My Portfolio →](https://hrithikky.github.io/portfolio/)**
 
-It combines custom animations, immersive transitions, interactive project showcases, and an experimental vector search visualization.
+---
+
+## Screenshots & Preview
+
+### 01 — Hero Section
+
+![Portfolio Hero](screenshots/hero.png)
+
+### 02 — About & Credentials
+
+![About and Credentials](screenshots/about.png)
+
+### 03 — Projects & Works Gallery
+
+![Projects Gallery](screenshots/works.png)
+
+### 04 — Contact Section
+
+![Contact Section](screenshots/contact.png)
+
+---
 
 ## Key Features
 
-### 1. Interactive Hero Experience
-- Fullscreen clay-style 3D portrait bust.
-- Muted sage-olive background (`#919f84`).
-- Subtle mouse-based parallax interaction.
-- Custom viewfinder-inspired interface.
-- Corner crosshairs and inset framing.
-- Floating GitHub, LinkedIn, and Contact controls.
+- **Interactive Hero Experience:** Custom clay-style 3D portrait, mouse parallax, and immersive visual composition.
+- **Scroll-Based Animations:** Fixed visual stage, smooth portrait transitions, and sticky horizontal project gallery.
+- **Custom Texture System:** Procedural HTML5 Canvas textures with diagonal patterns and paper-grain effects.
+- **Project Case Studies:** Interactive project details and floating modals.
+- **Interactive VectorDB Lab:** Compare HNSW, KD-Tree, and Brute-Force search algorithms using 90 clustered vectors.
+- **Contact Interface:** Personal contact information and interactive contact form.
 
-### 2. Scroll-Based Visual Choreography
-- Fixed fullscreen visual stage.
-- Smooth portrait transitions during scrolling.
-- Zoomed portrait composition.
-- Frosted-glass résumé timeline.
-- Transition into a dark visual stage.
-- Sticky horizontal Works gallery.
-
-### 3. Custom Analog Texture System
-- Procedural HTML5 Canvas texture generation.
-- Diagonal ribbed-knit pattern.
-- Speckled paper-grain effect.
-- Viewport-wide texture overlay.
-- CSS blending using `mix-blend-mode: multiply`.
-
-### 4. Interactive Project Case Studies
-
-Explore projects, technical work, and achievements through floating case-study modals.
-
-Featured sections include:
+## Featured Projects & Work
 
 - CareerIQ AI
-- VectorDB (C++)
+- VectorDB — C++
 - Mango SaaS
 - Uncle Fab & Tensorik
 - Hack for Impact — IIIT Delhi
 - ISTE Leadership
 - Complete Technical Stack
 
-### 5. Interactive VectorDB Lab
-
-An embedded interactive 2D vector search visualization.
-
-**Features:**
-- 90 clustered vectors.
-- Interactive click-and-drag functionality.
-- Live search visualization.
-- Comparison of three search algorithms:
-  - HNSW
-  - KD-Tree
-  - Brute-Force
-
----
-
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| HTML5 | Structure and content |
-| CSS3 | Styling, layout, animations |
-| Vanilla JavaScript | Interactions and application logic |
+| HTML5 | Website structure |
+| CSS3 | Styling and animations |
+| JavaScript | Application logic and interactions |
 | HTML5 Canvas | Procedural textures |
-| JavaScript Modules | Code organization |
-| CSS Transforms | Visual transitions and parallax |
-
----
+| C++ | Vector database implementation |
+| HNSW | Approximate nearest-neighbour search |
+| KD-Tree | Spatial search visualization |
 
 ## Project Structure
 
 ```text
 Portfolio/
-│
-├── index.html
-│
 ├── assets/
 │   └── hero-bust.jpg
-│
+├── screenshots/
+│   ├── hero.png
+│   ├── about.png
+│   ├── works.png
+│   └── contact.png
 ├── styles/
 │   └── main.css
-│
-└── js/
-    ├── data.js
-    ├── texture.js
-    ├── vectordb-lab.js
-    └── app.js
+├── js/
+│   ├── data.js
+│   ├── texture.js
+│   ├── vectordb-lab.js
+│   └── app.js
+├── index.html
+└── README.md
 ```
 
-## Customization
+## Run Locally
 
-To update personal profile links, open:
+1. Clone this repository.
+2. Open the project in VS Code.
+3. Start a local server using Live Server or Python:
 
-`js/data.js`
+```bash
+python -m http.server 8080
+```
 
-Locate `profile.links` and update the following values:
+4. Open `http://localhost:8080` in your browser.
 
-- `github` — GitHub profile URL.
-- `linkedin` — LinkedIn profile URL.
-- `mangoRepo` — Mango SaaS repository URL.
-
----
-
-## Running Locally
-
-1. Clone the repository.
-2. Open the project folder in VS Code.
-3. Open `index.html` using Live Server or a local development server.
-4. Explore the portfolio in your browser.
-
-No npm installation, bundler, or external build process is required.
-
----
+No external build process is required.
 
 ## Author
 
 **Hrithik Kumar Yadav**
 
-GitHub: https://github.com/HrithiKKY
-
-Portfolio Repository: https://github.com/HrithiKKY/portfolio
+- GitHub: [@HrithiKKY](https://github.com/HrithiKKY)
+- Portfolio: [Live Website](https://hrithikky.github.io/portfolio/)
 
 ---
 
+
+### License
+
+This project is publicly available for viewing and portfolio demonstration only.
+
+No license is granted for copying, modification, redistribution, or commercial reuse.
+
+**All rights reserved.**
+
+For permission or collaboration inquiries, contact the author through GitHub.
