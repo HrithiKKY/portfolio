@@ -15,7 +15,6 @@ window.PORTFOLIO = {
     links: {
       github: 'https://www.linkedin.com/in/hrithikky/', 
       linkedin: 'https://github.com/HrithiKKY'
-      mangoRepo: 'https://hrithikky.github.io/Mango/' 
     }
   },
 
