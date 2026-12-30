@@ -1,29 +1,177 @@
-# About Hrithik — Editorial Clay-Portrait Portfolio
+Hrithik Kumar Yadav — Personal Portfolio
 
-Redesigned in the tactile editorial aesthetic of `about.senbuzy.com` using Hrithik Kumar Yadav's resume data, zero external build step, and a bespoke clay-style 3D portrait bust (`assets/hero-bust.jpg`).
+An immersive, interactive developer portfolio showcasing my projects, technical skills, experience, leadership activities, and development journey.
 
-## Key Highlights
-- **Fixed Stage + Scroll Choreography** — Fullscreen clay-motion bust on a muted sage-olive backdrop (`#919f84`) with subtle mouse parallax, transitioning smoothly into a zoomed left-side portrait behind the frosted `.glass-rail` Résumé timeline, then into a moody dark stage for the **sticky horizontal Works gallery**.
-- **Tactile Analog Overlay** — Lightweight procedural HTML5 Canvas diagonal ribbed knit & speckled paper-grain texture (`js/texture.js`) blended across the entire viewport with `mix-blend-mode: multiply`.
-- **Hero Viewfinder Chrome** — Corner `+` crosshairs, inset frame, metadata corners (`HRITHIK KUMAR YADAV`, `PORTFOLIO — 2026`, `CODE · SYSTEMS · AI`, `BASED IN CHANDIGARH`), and minimal floating top-right controls (`GitHub`, `LinkedIn`, `Contact`).
-- **Floating Case-Study Modals** — Click any row across the 4 horizontal Works panels to inspect **CareerIQ AI**, **VectorDB (C++)**, **Mango SaaS**, **Uncle Fab & Tensorik**, **Hack for Impact IIIT Delhi**, **ISTE Leadership**, or the **Complete Technical Stack**.
-- **Embedded Interactive VectorDB Lab** — Inside Panel `02 → Interactive 2D Search Lab`, click or drag to compare **HNSW**, **KD-Tree**, and **Brute-Force** live on 90 clustered vectors.
+Designed with a distinctive editorial clay-inspired aesthetic, interactive scroll choreography, custom visual textures, and a bespoke 3D portrait bust.
 
-## Customize Links
-Open `js/data.js` and fill in `profile.links`:
-- `github` — your GitHub profile URL
-- `linkedin` — your LinkedIn profile URL
-- `mangoRepo` — your Mango SaaS repository URL
+Built using HTML5, CSS3, and Vanilla JavaScript without any external build tools or frameworks.
 
-## Folder Structure
-```text
+Overview
+
+This portfolio is designed to present my work and technical capabilities through an interactive visual experience rather than a conventional static portfolio layout.
+
+It combines custom animations, immersive transitions, interactive project showcases, and an experimental vector search visualization.
+
+Key Features
+
+1. Interactive Hero Experience
+
+Fullscreen clay-style 3D portrait bust.
+
+Muted sage-olive background (#919f84).
+
+Subtle mouse-based parallax interaction.
+
+Custom viewfinder-inspired interface.
+
+Corner crosshairs and inset framing.
+
+Floating GitHub, LinkedIn, and Contact controls.
+
+2. Scroll-Based Visual Choreography
+
+Fixed fullscreen visual stage.
+
+Smooth portrait transitions during scrolling.
+
+Zoomed portrait composition.
+
+Frosted-glass résumé timeline.
+
+Transition into a dark visual stage.
+
+Sticky horizontal Works gallery.
+
+3. Custom Analog Texture System
+
+Procedural HTML5 Canvas texture generation.
+
+Diagonal ribbed-knit pattern.
+
+Speckled paper-grain effect.
+
+Viewport-wide texture overlay.
+
+CSS blending using mix-blend-mode: multiply.
+
+4. Interactive Project Case Studies
+
+Explore projects, technical work, and achievements through floating case-study modals.
+
+Featured sections include:
+
+CareerIQ AI
+
+VectorDB (C++)
+
+Mango SaaS
+
+Uncle Fab & Tensorik
+
+Hack for Impact — IIIT Delhi
+
+ISTE Leadership
+
+Complete Technical Stack
+
+5. Interactive VectorDB Lab
+
+An embedded interactive 2D vector search visualization.
+
+Features:
+
+90 clustered vectors.
+
+Interactive click-and-drag functionality.
+
+Live search visualization.
+
+Comparison of three search algorithms:
+
+HNSW
+
+KD-Tree
+
+Brute-Force
+
+Technology Stack
+
+Technology
+
+Purpose
+
+HTML5
+
+Structure and content
+
+CSS3
+
+Styling, layout, animations
+
+Vanilla JavaScript
+
+Interactions and application logic
+
+HTML5 Canvas
+
+Procedural textures
+
+JavaScript Modules
+
+Code organization
+
+CSS Transforms
+
+Visual transitions and parallax
+
+Project Structure
+
 Portfolio/
+│
 ├── index.html
-├── assets/hero-bust.jpg
-├── styles/main.css
+│
+├── assets/
+│   └── hero-bust.jpg
+│
+├── styles/
+│   └── main.css
+│
 └── js/
     ├── data.js
     ├── texture.js
     ├── vectordb-lab.js
     └── app.js
-```
+
+Customization
+
+To update personal profile links, open:
+
+js/data.js
+
+Locate profile.links and update the following values:
+
+github — GitHub profile URL.
+
+linkedin — LinkedIn profile URL.
+
+mangoRepo — Mango SaaS repository URL.
+
+Running Locally
+
+Clone the repository.
+
+Open the project folder in VS Code.
+
+Open index.html using Live Server or a local development server.
+
+Explore the portfolio in your browser.
+
+No npm installation, bundler, or external build process is required.
+
+Author
+
+Hrithik Kumar Yadav
+
+GitHub: https://github.com/HrithiKKY
+
+Portfolio Repository: https://github.com/HrithiKKY/portfolios
