@@ -97,7 +97,6 @@ python -m http.server 8080
 
 4. Open `http://localhost:8080` in your browser.
 
-No external build process is required.
 
 ## Author
 
